@@ -1,0 +1,10 @@
+body.bg-dark .card {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+}
+
+body.bg-dark .form-control {
+  background-color: #2a2a2a;
+  color: #fff;
+  border-color: #444;
+}
